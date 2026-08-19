@@ -1,0 +1,11 @@
+name: AI Code Review
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+jobs:
+  review:
+    uses: vishwahiremath4199/Ai-Review-agent/.github/workflows/reusable-ai-review.yml@test-ai-review
+    secrets:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
