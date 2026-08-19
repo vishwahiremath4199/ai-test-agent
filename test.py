@@ -1,3 +1,5 @@
-def calculate_total(price, quantity):
-    password = "admin123"
-    return price - quantity
+def calculate(a, b):
+    return a + b
+
+result = calculate(10, 20)
+print(result)
